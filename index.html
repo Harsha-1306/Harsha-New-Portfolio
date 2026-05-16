@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsha Ramisetty | AI Engineer & Backend Developer</title>
+    <meta name="description" content="Software Engineer specializing in AI/LLM Systems, Cloud-Native Architecture, and Scalable Backend Development. M.Sc. Web & Data Science, University of Koblenz.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">HR<span class="accent">.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#github">GitHub</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" onclick="closeMobile()">About</a>
+        <a href="#experience" onclick="closeMobile()">Experience</a>
+        <a href="#projects" onclick="closeMobile()">Projects</a>
+        <a href="#github" onclick="closeMobile()">GitHub</a>
+        <a href="#contact" onclick="closeMobile()">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <p class="hero-greeting reveal">Hello, I'm</p>
+                <h1 class="hero-name reveal">Harsha<br>Ramisetty<span class="accent">.</span></h1>
+                <p class="hero-tagline reveal">AI Engineer & Backend Developer building context-aware LLM systems, cloud-native services, and scalable data pipelines.</p>
+                <div class="hero-cta reveal">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                </div>
+                <div class="hero-stats reveal">
+                    <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Projects</span></div>
+                    <div class="stat"><span class="stat-num">1+</span><span class="stat-label">Years Exp</span></div>
+                    <div class="stat"><span class="stat-num">18</span><span class="stat-label">Repositories</span></div>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="hero-image-frame">
+                    <div class="code-block">
+                        <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                        <pre><code><span class="kw">class</span> <span class="fn">HarshaRamisetty</span>:
+    role = <span class="str">"AI Engineer"</span>
+    stack = [<span class="str">"Python"</span>, <span class="str">"LangChain"</span>,
+             <span class="str">"FastAPI"</span>, <span class="str">"K8s"</span>]
+    focus = [<span class="str">"LLM Systems"</span>,
+             <span class="str">"RAG Pipelines"</span>,
+             <span class="str">"Cloud-Native"</span>]
+
+    <span class="kw">def</span> <span class="fn">build</span>(self):
+        <span class="kw">return</span> <span class="str">"Scalable AI"</span></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-label reveal">01 / About</div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <h2>Building intelligent systems that bridge AI and production infrastructure.</h2>
+                    <p>M.Sc. Web & Data Science student at the University of Koblenz with professional experience building context-aware LLM applications, agentic AI systems, and cloud-native backend services.</p>
+                    <p>Hands-on expertise in conversational memory pipelines, retrieval-augmented generation (RAG), multi-agent orchestration, and scalable Python API development. Strong interest in personalized AI systems, context engineering, and intelligent automation.</p>
+                </div>
+                <div class="about-skills reveal">
+                    <div class="skill-category">
+                        <h4>AI / LLM Systems</h4>
+                        <div class="skill-tags">
+                            <span>Python</span><span>LangChain</span><span>RAG</span><span>FAISS</span><span>PyTorch</span><span>OpenCV</span><span>YOLOv8</span><span>Prompt Engineering</span><span>Multi-Agent Orchestration</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Cloud & DevOps</h4>
+                        <div class="skill-tags">
+                            <span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span><span>Ansible</span><span>Prometheus</span><span>Grafana</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Backend & Data</h4>
+                        <div class="skill-tags">
+                            <span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>GraphQL</span><span>PostgreSQL</span><span>Node.js</span><span>SQL</span><span>Microservices</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <div class="container">
+            <div class="section-label reveal">02 / Education</div>
+            <div class="edu-grid reveal">
+                <div class="edu-card">
+                    <div class="edu-year">2025 - Present</div>
+                    <h3>M.Sc. Web & Data Science</h3>
+                    <p class="edu-school">University of Koblenz, Germany</p>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-year">2020 - 2024</div>
+                    <h3>B.Tech Computer Science</h3>
+                    <p class="edu-school">KKR & KSR Institute of Technology and Sciences</p>
+                    <p class="edu-detail">AI Specialization | GPA: 1.9</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-label reveal">03 / Experience</div>
+            <div class="exp-card reveal">
+                <div class="exp-header">
+                    <div>
+                        <h3>Associate Software Engineer</h3>
+                        <p class="exp-company">Norwin Technologies</p>
+                    </div>
+                    <span class="exp-date">May 2024 - Jun 2025</span>
+                </div>
+                <ul class="exp-list">
+                    <li>Engineered context-aware LLM workflows using LangChain, vector retrieval pipelines, and structured prompt orchestration for multi-turn AI interactions</li>
+                    <li>Developed LLM evaluation framework measuring hallucination risk, retrieval quality, token efficiency, and memory retention across sessions</li>
+                    <li>Built modular FastAPI-based inference services supporting scalable model integration and agentic AI orchestration in production</li>
+                    <li>Integrated heterogeneous data sources (PostgreSQL, vector embeddings, JSON) into unified retrieval workflows for AI-driven recommendations</li>
+                    <li>Automated CI/CD pipelines using GitHub Actions, eliminating manual releases and ensuring quality on every commit</li>
+                    <li>Optimized PostgreSQL query performance and indexing, reducing API response latency by 40%</li>
+                </ul>
+                <div class="exp-tech">
+                    <span>Python</span><span>FastAPI</span><span>LangChain</span><span>AWS</span><span>Docker</span><span>PostgreSQL</span><span>GitHub Actions</span>
+                </div>
+                <div class="exp-award">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Recognition & Reward (RnR) Award - Sole Associate-level recipient for outstanding engineering contributions</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-label reveal">04 / Featured Projects</div>
+            <div class="projects-grid">
+
+                <div class="project-card reveal">
+                    <div class="project-num">01</div>
+                    <h3>Context-Aware Multi-Agent Intelligence Platform</h3>
+                    <p>Multi-agent orchestration platform with persistent conversational memory, RAG pipelines integrating structured data and FAISS vector retrieval, and AWS Bedrock LLM inference.</p>
+                    <div class="project-tech"><span>Python</span><span>LangChain</span><span>FAISS</span><span>FastAPI</span><span>PostgreSQL</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/Harsha-1306/Context-Aware-Multi-Agent-Platform" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                    <span class="project-date">Apr 2025 - Jun 2025</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">02</div>
+                    <h3>Adaptive LLM Evaluation & Memory Optimization Framework</h3>
+                    <p>Scalable evaluation framework measuring semantic accuracy, hallucination risk, contextual consistency, response latency, and memory retention with automated CI/CD pipelines.</p>
+                    <div class="project-tech"><span>Python</span><span>PyTest</span><span>NumPy</span><span>GitHub Actions</span><span>CI/CD</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/Harsha-1306/Adaptive-LLM-Evaluation-Memory-Optimization-Framework" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                    <span class="project-date">Jan 2025 - Mar 2025</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">03</div>
+                    <h3>Enterprise Analytics Agent</h3>
+                    <p>LLM-powered agentic system querying structured and unstructured data via natural language, with RAG, FAISS vector search, and SQL tool-calling agents deployed on Kubernetes.</p>
+                    <div class="project-tech"><span>Python</span><span>LangChain</span><span>FAISS</span><span>FastAPI</span><span>Kubernetes</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/Harsha-1306/Enterprise-analytics-agent-LLMs-AgenticAI-" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                    <span class="project-date">Apr 2025 - Jun 2025</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">04</div>
+                    <h3>Real-Time Object Detection Service</h3>
+                    <p>Fine-tuned YOLOv8 model with Vision-LLM (LLaVA) for scene description, wrapped in Flask REST API with Docker containerization for portable deployment.</p>
+                    <div class="project-tech"><span>Python</span><span>YOLOv8</span><span>LLaVA</span><span>Flask</span><span>Docker</span><span>PyTorch</span></div>
+                    <span class="project-date">Feb 2025 - Apr 2025</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">05</div>
+                    <h3>Job Orchestration Platform</h3>
+                    <p>Scalable microservices platform on Kubernetes with Terraform IaC, automated CI/CD container builds, and Linux-based deployment environment management.</p>
+                    <div class="project-tech"><span>Kubernetes</span><span>Docker</span><span>Terraform</span><span>GitHub Actions</span><span>Linux</span></div>
+                    <span class="project-date">Mar 2025 - May 2025</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">06</div>
+                    <h3>Cloud-Native Digital Twin Prototype</h3>
+                    <p>Mirrors physical sensor states in a virtual representation with real-time data ingestion, Flask REST API, Docker Compose stack, and live monitoring dashboard.</p>
+                    <div class="project-tech"><span>Python</span><span>Flask</span><span>Docker</span><span>PostgreSQL</span><span>REST API</span></div>
+                    <span class="project-date">Nov 2024 - Jan 2025</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">07</div>
+                    <h3>Cloud Monitoring & Alerting System</h3>
+                    <p>Infrastructure monitoring with Prometheus metrics, Grafana dashboards, threshold-based alerting, and containerized deployment for application uptime tracking.</p>
+                    <div class="project-tech"><span>Python</span><span>Prometheus</span><span>Grafana</span><span>Docker</span><span>Linux</span></div>
+                    <span class="project-date">Oct 2024 - Dec 2024</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">08</div>
+                    <h3>Personalized Conversational Retrieval System</h3>
+                    <p>User-specific context retrieval with semantic embeddings, GraphQL/REST APIs, and modular backend components for agentic reasoning integration.</p>
+                    <div class="project-tech"><span>Python</span><span>FastAPI</span><span>GraphQL</span><span>PostgreSQL</span><span>Docker</span></div>
+                    <span class="project-date">Oct 2024 - Dec 2024</span>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-num">09</div>
+                    <h3>Diabetic Retinopathy Detection</h3>
+                    <p>CNN-based classifier on Kaggle EyePACS dataset detecting early-stage diabetes with iterative preprocessing and class-imbalance corrections.</p>
+                    <div class="project-tech"><span>Python</span><span>CNN</span><span>OpenCV</span><span>Deep Learning</span></div>
+                    <span class="project-date">Aug 2024 - Nov 2024</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Repos -->
+    <section id="github">
+        <div class="container">
+            <div class="section-label reveal">05 / GitHub Repositories</div>
+            <p class="section-subtitle reveal">Open-source work and personal projects on <a href="https://github.com/Harsha-1306" target="_blank">github.com/Harsha-1306</a></p>
+            <div class="repo-grid reveal">
+                <a href="https://github.com/Harsha-1306/Context-Aware-Multi-Agent-Platform" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Context-Aware-Multi-Agent-Platform</h4>
+                    <span class="repo-lang"><span class="lang-dot js"></span>JavaScript</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/Adaptive-LLM-Evaluation-Memory-Optimization-Framework" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Adaptive-LLM-Evaluation-Memory-Optimization-Framework</h4>
+                    <span class="repo-lang"><span class="lang-dot py"></span>Python</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/Enterprise-analytics-agent-LLMs-AgenticAI-" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Enterprise-analytics-agent-LLMs-AgenticAI</h4>
+                    <span class="repo-lang"><span class="lang-dot py"></span>Python</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/Industrial-Grade-Multi-Model-Classification-Pipeline" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Industrial-Grade-Multi-Model-Classification-Pipeline</h4>
+                    <span class="repo-lang"><span class="lang-dot py"></span>Python</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/Nlp-Sentiment-Analysis" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Nlp-Sentiment-Analysis</h4>
+                    <span class="repo-lang"><span class="lang-dot py"></span>Python</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/Dev-Pulse" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Dev-Pulse</h4>
+                    <span class="repo-lang"><span class="lang-dot ts"></span>TypeScript</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/NexusChat---AI-Interface" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>NexusChat - AI Interface</h4>
+                    <span class="repo-lang"><span class="lang-dot ts"></span>TypeScript</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/internal-api-management-platform" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>internal-api-management-platform</h4>
+                    <span class="repo-lang"><span class="lang-dot py"></span>Python</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/Vendor-Approval-Workflow-Platform" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Vendor-Approval-Workflow-Platform</h4>
+                    <span class="repo-lang"><span class="lang-dot"></span>Multi</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/Expense-Tracker" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>Expense-Tracker (SAP BTP)</h4>
+                    <span class="repo-lang"><span class="lang-dot js"></span>JavaScript</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/http-service-deployment" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>http-service-deployment</h4>
+                    <span class="repo-lang"><span class="lang-dot"></span>Ansible/YAML</span>
+                </a>
+                <a href="https://github.com/Harsha-1306/House-Prediction" target="_blank" class="repo-card">
+                    <i class="fa-brands fa-github"></i>
+                    <h4>House-Prediction</h4>
+                    <span class="repo-lang"><span class="lang-dot py"></span>Python</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-label reveal">06 / Contact</div>
+            <div class="contact-content reveal">
+                <h2>Let's build something<br>intelligent together<span class="accent">.</span></h2>
+                <p>Currently pursuing M.Sc. at University of Koblenz and open to opportunities in AI Engineering, Backend Development, and Cloud-Native Systems.</p>
+                <div class="contact-links">
+                    <a href="mailto:ramisettyh59@gmail.com" class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>ramisettyh59@gmail.com</span>
+                    </a>
+                    <a href="tel:+4915510525174" class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+49 15510525174</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/harsharamisetty/" target="_blank" class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>linkedin.com/in/harsharamisetty</span>
+                    </a>
+                    <a href="https://github.com/Harsha-1306" target="_blank" class="contact-item">
+                        <i class="fa-brands fa-github"></i>
+                        <span>github.com/Harsha-1306</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Designed & Built by Harsha Ramisetty</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
